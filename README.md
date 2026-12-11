@@ -12,8 +12,8 @@ Technical Focus
 
 Current Learning
 
-    CCNA In Progress
-    Preparing for CompTIA A+
+    CompTIA A+ In Progress
+    Preparing for CCNA
     Building hands-on networking and systems administration labs
 
 <!-- Featured Projects
